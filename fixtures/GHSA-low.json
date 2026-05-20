@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fake-low-0002",
+  "modified": "2023-06-15T10:00:00Z",
+  "published": "2023-06-10T10:00:00Z",
+  "aliases": [],
+  "summary": "Information disclosure in another-lib",
+  "details": "Low severity issue.",
+  "severity": [],
+  "affected": [{"package": {"ecosystem": "PyPI", "name": "another-lib"}}],
+  "references": [],
+  "database_specific": {
+    "severity": "LOW",
+    "cwe_ids": [],
+    "github_reviewed": true
+  }
+}

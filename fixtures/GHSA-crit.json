@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fake-crit-0001",
+  "modified": "2024-01-15T10:00:00Z",
+  "published": "2024-01-10T10:00:00Z",
+  "aliases": ["CVE-2024-99999"],
+  "summary": "Remote code execution in example-lib",
+  "details": "A detailed multi-line description of the vulnerability goes here.",
+  "severity": [
+    {"type": "CVSS_V3", "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"}
+  ],
+  "affected": [
+    {
+      "package": {"ecosystem": "npm", "name": "example-lib"},
+      "ranges": [{"type": "SEMVER", "events": [{"introduced": "0"}, {"fixed": "1.2.3"}]}]
+    }
+  ],
+  "references": [
+    {"type": "WEB", "url": "https://example.com/advisory"},
+    {"type": "ADVISORY", "url": "https://github.com/advisories/GHSA-fake-crit-0001"}
+  ],
+  "database_specific": {
+    "severity": "CRITICAL",
+    "cwe_ids": ["CWE-94"],
+    "github_reviewed": true,
+    "cvss": {
+      "score": 9.8,
+      "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  }
+}

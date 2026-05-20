@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fake-mod-0004",
+  "modified": "2021-04-01T10:00:00Z",
+  "published": "2021-03-25T10:00:00Z",
+  "aliases": ["CVE-2021-12345"],
+  "summary": "Reflected XSS in fourth-lib",
+  "details": "Moderate severity XSS.",
+  "severity": [
+    {"type": "CVSS_V3", "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"}
+  ],
+  "affected": [{"package": {"ecosystem": "npm", "name": "fourth-lib"}}],
+  "references": [],
+  "database_specific": {
+    "severity": "MODERATE",
+    "cwe_ids": ["CWE-79"],
+    "github_reviewed": true,
+    "cvss": {"score": 6.1, "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"}
+  }
+}
